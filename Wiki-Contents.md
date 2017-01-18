@@ -1,1 +1,1 @@
-Environment Setup
+[Development Environment Setup](https://github.com/chryssac/testingIntelliJ/wiki/Environment-Setup)
