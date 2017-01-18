@@ -3,4 +3,4 @@ Welcome to the testingIntelliJ wiki!
 Testing the wiki capabilities of GitHub
 
 
-Contents
+[Wiki Contents Page](https://github.com/chryssac/testingIntelliJ/wiki/Wiki-Contents)
